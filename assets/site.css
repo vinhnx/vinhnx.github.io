@@ -196,7 +196,7 @@ a:hover, a:focus-visible {
 .stat-strip {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px 20px;
+    gap: 4px 16px;
     margin: 0 0 12px;
     color: var(--muted);
 }
