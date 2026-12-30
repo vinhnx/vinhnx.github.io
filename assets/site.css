@@ -1,17 +1,17 @@
 :root {
     /* Follows the system theme unless theme.js sets data-theme.
-       Light colors come from Vitesse Light, dark colors from Ciapre. */
+       Light colors come from Vitesse Light, dark colors from the VT Code site. */
     color-scheme: light dark;
-    --bg: light-dark(#ffffff, #1f2433);
-    --text: light-dark(#393a34, #c2b790);
-    --heading: light-dark(#393a34, #c2b790);
-    --muted: light-dark(#6b6c66, #b9aa99);
-    --border: light-dark(#e5e5e5, #343b4f);
-    --control-border: light-dark(#8a8b85, #7f8494);
-    --thumb-border: light-dark(#e5e5e5, #343b4f);
-    --link: light-dark(#1c6b48, #dea050);
-    --link-hover: light-dark(#a65e2b, #e8bf6a);
-    --award: light-dark(#ab5959, #e8bf6a);
+    --bg: light-dark(#ffffff, #0a0a0b);
+    --text: light-dark(#393a34, #f4f4f5);
+    --heading: light-dark(#393a34, #f4f4f5);
+    --muted: light-dark(#6b6c66, #a0a0a6);
+    --border: light-dark(#e5e5e5, #2c2c30);
+    --control-border: light-dark(#8a8b85, #6e6e76);
+    --thumb-border: light-dark(#e5e5e5, #2c2c30);
+    --link: light-dark(#1c6b48, #bfb38f);
+    --link-hover: light-dark(#a65e2b, #f4f4f5);
+    --award: light-dark(#ab5959, #bfb38f);
 }
 
 :root[data-theme="light"] {
