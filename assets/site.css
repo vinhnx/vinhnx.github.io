@@ -1,14 +1,26 @@
 :root {
-    --bg: #ffffff;
-    --text: #1f2328;
-    --heading: #111111;
-    --muted: #57606a;
-    --border: #e6e8ec;
-    --separator: #b0b7c0;
-    --link: #1769c2;
-    --link-hover: #b45309;
-    --award: #b91c1c;
-    --chip-bg: #f6f8fa;
+    /* Follows the system theme unless theme.js sets data-theme. */
+    color-scheme: light dark;
+    --bg: light-dark(#ffffff, #0d1117);
+    --text: light-dark(#1f2328, #e6edf3);
+    --heading: light-dark(#111111, #f0f6fc);
+    --muted: light-dark(#4b535d, #a5aeb8);
+    --border: light-dark(#e6e8ec, #30363d);
+    --control-border: light-dark(#818b98, #7d8590);
+    --thumb-border: light-dark(#d4d8de, #30363d);
+    --separator: light-dark(#b0b7c0, #59616b);
+    --link: light-dark(#0b5cad, #7cb8f8);
+    --link-hover: light-dark(#9a4307, #f0a04b);
+    --award: light-dark(#b91c1c, #ff8a82);
+    --chip-bg: light-dark(#f6f8fa, #161b22);
+}
+
+:root[data-theme="light"] {
+    color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
 }
 
 *, *::before, *::after {
@@ -23,26 +35,70 @@ body {
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    font-size: 14.5px;
-    line-height: 1.58;
-    -webkit-font-smoothing: antialiased;
+    font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    overflow-wrap: break-word;
 }
 
 a {
     color: var(--link);
-    text-decoration: none;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
     transition: color 0.15s ease;
 }
 
 a:hover, a:focus-visible {
     color: var(--link-hover);
-    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+    outline: 2px solid var(--link);
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    left: 16px;
+    top: 16px;
+    z-index: 1;
+    padding: 8px 14px;
+    background: var(--bg);
+}
+
+.theme-control {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9375rem;
+    color: var(--muted);
+}
+
+.theme-control[hidden] {
+    display: none;
+}
+
+.theme-control select {
+    min-height: 36px;
+    padding: 4px 8px;
+    border: 1px solid var(--control-border);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
 }
 
 .page-wrap {
     width: 100%;
-    max-width: 840px;
+    max-width: 900px;
     margin: 0 auto;
     padding: 28px 20px 56px;
 }
@@ -63,7 +119,7 @@ a:hover, a:focus-visible {
 .hero-name {
     margin: 0 0 14px;
     text-align: center;
-    font-size: 32px;
+    font-size: 2.25rem;
     font-weight: 400;
     letter-spacing: -0.015em;
     line-height: 1.2;
@@ -89,8 +145,8 @@ a:hover, a:focus-visible {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 4px 8px;
-    font-size: 14px;
+    gap: 6px 10px;
+    font-size: 1rem;
 }
 
 .sep {
@@ -105,8 +161,9 @@ a:hover, a:focus-visible {
 
 .section-heading {
     margin: 0 0 10px;
-    font-size: 22px;
-    font-weight: 400;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.3;
     letter-spacing: -0.01em;
     color: var(--heading);
 }
@@ -124,7 +181,7 @@ a:hover, a:focus-visible {
     background: var(--chip-bg);
     border: 1px solid var(--border);
     border-radius: 6px;
-    font-size: 13px;
+    font-size: 1rem;
     color: var(--muted);
 }
 
@@ -141,7 +198,7 @@ a:hover, a:focus-visible {
     display: block;
     width: 100%;
     height: auto;
-    border: 1px solid #d4d8de;
+    border: 1px solid var(--thumb-border);
     border-radius: 8px;
 }
 
@@ -157,7 +214,7 @@ a:hover, a:focus-visible {
     flex: 0 0 176px;
     width: 176px;
     height: 118px;
-    border: 1px solid #d4d8de;
+    border: 1px solid var(--thumb-border);
     border-radius: 2px;
     object-fit: cover;
 }
@@ -169,14 +226,14 @@ a:hover, a:focus-visible {
 
 .work-title {
     margin: 0;
-    font-size: 15px;
+    font-size: 1.125rem;
     font-weight: 700;
     line-height: 1.35;
 }
 
 .work-meta {
     margin-top: 3px;
-    font-size: 13.5px;
+    font-size: 1rem;
     color: var(--muted);
 }
 
@@ -190,13 +247,13 @@ a:hover, a:focus-visible {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    font-size: 13px;
+    font-size: 1rem;
 }
 
 .work-summary {
     margin: 7px 0 0;
-    font-size: 13.8px;
-    line-height: 1.54;
+    font-size: 1.0625rem;
+    line-height: 1.6;
 }
 
 /* Label and content lists */
@@ -213,18 +270,18 @@ a:hover, a:focus-visible {
     display: flex;
     align-items: baseline;
     gap: 14px;
-    font-size: 14px;
+    font-size: 1rem;
 }
 
 .misc-label {
-    flex: 0 0 150px;
+    flex: 0 0 170px;
     font-weight: 700;
-    font-size: 13.5px;
+    font-size: 1rem;
 }
 
 .dated-label {
-    flex: 0 0 92px;
-    font-size: 12.5px;
+    flex: 0 0 96px;
+    font-size: 0.9375rem;
     color: var(--muted);
     font-variant-numeric: tabular-nums;
 }
@@ -242,7 +299,7 @@ a:hover, a:focus-visible {
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 8px;
-    font-size: 12.5px;
+    font-size: 0.9375rem;
     color: var(--muted);
 }
 
@@ -269,7 +326,7 @@ a:hover, a:focus-visible {
 
 .position-title {
     margin: 0;
-    font-size: 14.5px;
+    font-size: 1.0625rem;
     font-weight: 700;
 }
 
@@ -281,7 +338,7 @@ a:hover, a:focus-visible {
 .date {
     flex-shrink: 0;
     white-space: nowrap;
-    font-size: 12.5px;
+    font-size: 0.9375rem;
     color: var(--muted);
     font-variant-numeric: tabular-nums;
 }
@@ -345,6 +402,14 @@ a:hover, a:focus-visible {
 }
 
 @media print {
+    :root, :root[data-theme] {
+        color-scheme: light;
+    }
+
+    .theme-control, .skip-link {
+        display: none;
+    }
+
     body {
         font-size: 12px;
     }

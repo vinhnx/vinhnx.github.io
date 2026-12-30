@@ -40,10 +40,22 @@ layout: null
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
     <link rel="stylesheet" href="/assets/site.css">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+    <script src="/assets/theme.js"></script>
 </head>
 
 <body>
-    <main class="page-wrap">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <main class="page-wrap" id="content">
+        <div class="theme-control" hidden>
+            <label for="theme-select">Theme</label>
+            <select id="theme-select">
+                <option value="system">System</option>
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+            </select>
+        </div>
         <header class="hero">
             <div class="hero-bio">
                 <h1 class="hero-name">Nguyễn Xuân Vĩnh</h1>
@@ -82,7 +94,7 @@ layout: null
             </div>
 
             <article class="work-row">
-                <img class="work-thumb" src="/assets/img/vtcode.webp" width="528" height="354" alt="VT Code desktop app showing an agent session and its activity log">
+                <img class="work-thumb" src="/assets/img/vtcode-thumb.webp" width="629" height="354" alt="VT Code desktop app showing an agent session and its activity log">
                 <div class="work-body">
                     <h3 class="work-title"><a href="https://vinhnx.github.io/VTCode/">VT Code</a></h3>
                     <div class="work-meta">Rust, 2025 – Present. MIT OR Apache-2.0</div>

@@ -12,10 +12,22 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
     <link rel="stylesheet" href="/assets/site.css">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+    <script src="/assets/theme.js"></script>
 </head>
 
 <body>
-    <main class="page-wrap">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <main class="page-wrap" id="content">
+        <div class="theme-control" hidden>
+            <label for="theme-select">Theme</label>
+            <select id="theme-select">
+                <option value="system">System</option>
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+            </select>
+        </div>
         <header class="cv-header">
             <h1 class="hero-name">Nguyễn Xuân Vĩnh</h1>
             <p class="cv-subtitle">Senior Software Engineer · AI Agents &amp; Native Applications</p>
