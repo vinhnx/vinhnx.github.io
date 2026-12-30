@@ -18,3 +18,7 @@ show_downloads: false
 plugins:
     - jekyll-sitemap
     - jekyll-feed
+
+# Repository tooling, not site content
+exclude:
+    - scripts

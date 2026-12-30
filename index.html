@@ -85,19 +85,21 @@ layout: null
             <h2 class="section-heading">Selected Projects</h2>
             <p class="section-intro">I build agent runtimes, AI applications, and native apps. The full list is on my <a href="https://github.com/vinhnx?tab=repositories">GitHub profile</a>.</p>
 
-            <div class="stat-strip" aria-label="VT Code statistics, December 2026">
-                <span><strong>VT Code</strong>, December 2026</span>
-                <span><strong>939</strong> GitHub stars</span>
-                <span><strong>109</strong> forks</span>
-                <span><strong>32</strong> contributors</span>
-                <span><strong>31,000+</strong> crates.io downloads</span>
+            <div class="stat-strip" role="group" aria-label="GitHub and crates.io totals, {{ site.data.stats.updated }}">
+                <span><strong>{{ site.data.stats.stars }}</strong> GitHub stars</span>
+                <span><strong>{{ site.data.stats.repos }}</strong> original public repos</span>
+                <span><strong>{{ site.data.stats.followers }}</strong> followers</span>
+                <span><strong>{{ site.data.stats.crate_downloads }}</strong> crates.io downloads</span>
+                <span>{{ site.data.stats.updated }}</span>
             </div>
 
             <article class="work-row">
-                <img class="work-thumb" src="/assets/img/vtcode-thumb.webp" width="629" height="354" alt="VT Code desktop app showing an agent session and its activity log">
+                <a class="work-zoom" href="/assets/img/vtcode.webp" aria-label="View VT Code screenshot full screen">
+                    <img class="work-thumb" src="/assets/img/vtcode-thumb.webp" width="629" height="354" alt="VT Code desktop app showing an agent session and its activity log">
+                </a>
                 <div class="work-body">
                     <h3 class="work-title"><a href="https://vinhnx.github.io/VTCode/">VT Code</a></h3>
-                    <div class="work-meta">Rust, 2025 – Present. MIT OR Apache-2.0</div>
+                    <div class="work-meta">Rust, 2025 – Present. {{ site.data.stats.vtcode_stars }} stars, {{ site.data.stats.vtcode_forks }} forks. MIT OR Apache-2.0</div>
                     <div class="work-links">
                         <a href="https://github.com/vinhnx/VTCode">GitHub</a>
                         <span class="sep" aria-hidden="true">/</span>
@@ -114,10 +116,12 @@ layout: null
             </article>
 
             <article class="work-row">
-                <img class="work-thumb" src="/assets/img/clendar.webp" width="528" height="354" loading="lazy" alt="Clendar month view on iPhone">
+                <a class="work-zoom" href="/assets/img/clendar-full.webp" aria-label="View Clendar screenshot full screen">
+                    <img class="work-thumb" src="/assets/img/clendar.webp" width="528" height="354" loading="lazy" alt="Clendar month view on iPhone">
+                </a>
                 <div class="work-body">
                     <h3 class="work-title"><a href="https://github.com/vinhnx/Clendar">Clendar</a></h3>
-                    <div class="work-meta">Swift, 2020 – Present. 749 stars. <span class="work-award">Featured by Apple</span></div>
+                    <div class="work-meta">Swift, 2020 – Present. {{ site.data.stats.clendar_stars }} stars. <span class="work-award">Featured by Apple</span></div>
                     <div class="work-links">
                         <a href="https://github.com/vinhnx/Clendar">GitHub</a>
                         <span class="sep" aria-hidden="true">/</span>
@@ -128,7 +132,9 @@ layout: null
             </article>
 
             <article class="work-row">
-                <img class="work-thumb" src="/assets/img/vtchat.webp" width="528" height="354" loading="lazy" alt="VT Chat drawing a line chart from a prompt">
+                <a class="work-zoom" href="/assets/img/vtchat-full.webp" aria-label="View VT Chat screenshot full screen">
+                    <img class="work-thumb" src="/assets/img/vtchat.webp" width="528" height="354" loading="lazy" alt="VT Chat drawing a line chart from a prompt">
+                </a>
                 <div class="work-body">
                     <h3 class="work-title"><a href="https://github.com/vinhnx/vtchat">VT Chat</a></h3>
                     <div class="work-meta">TypeScript, 2024 – 2026. Archived</div>
@@ -137,16 +143,20 @@ layout: null
             </article>
 
             <article class="work-row">
-                <img class="work-thumb" src="/assets/img/vtai.webp" width="528" height="354" loading="lazy" alt="VT.ai chat start screen">
+                <a class="work-zoom" href="/assets/img/vtai-full.webp" aria-label="View VT.ai screenshot full screen">
+                    <img class="work-thumb" src="/assets/img/vtai.webp" width="528" height="354" loading="lazy" alt="VT.ai chat start screen">
+                </a>
                 <div class="work-body">
                     <h3 class="work-title"><a href="https://github.com/vinhnx/VT.ai">VT.ai</a></h3>
-                    <div class="work-meta">Python, 2024 – 2026. 116 stars. Archived</div>
+                    <div class="work-meta">Python, 2024 – 2026. {{ site.data.stats.vtai_stars }} stars. Archived</div>
                     <p class="work-summary">A multimodal AI chat app that uses semantic routing to choose how to handle each conversation.</p>
                 </div>
             </article>
 
             <article class="work-row">
-                <img class="work-thumb" src="/assets/img/ciapre.webp" width="528" height="354" loading="lazy" alt="Ciapre color scheme in Xcode settings">
+                <a class="work-zoom" href="/assets/img/ciapre-full.webp" aria-label="View Ciapre screenshot full screen">
+                    <img class="work-thumb" src="/assets/img/ciapre.webp" width="528" height="354" loading="lazy" alt="Ciapre color scheme in Xcode settings">
+                </a>
                 <div class="work-body">
                     <h3 class="work-title"><a href="https://github.com/vinhnx/Ciapre">Ciapre</a></h3>
                     <div class="work-meta">Color scheme, since 2013</div>
@@ -169,7 +179,7 @@ layout: null
             <ul class="misc-list">
                 <li>
                     <div class="misc-label"><a href="https://github.com/vinhnx/tui-shimmer">tui-shimmer</a></div>
-                    <div class="misc-content">Unicode-aware shimmer text effect for Ratatui terminal interfaces. 78,000+ downloads on <a href="https://crates.io/crates/tui-shimmer">crates.io</a>.</div>
+                    <div class="misc-content">Unicode-aware shimmer text effect for Ratatui terminal interfaces. {{ site.data.stats.tui_shimmer_downloads }} downloads on <a href="https://crates.io/crates/tui-shimmer">crates.io</a>.</div>
                 </li>
                 <li>
                     <div class="misc-label"><a href="https://github.com/vinhnx/codemods">Codemods</a></div>
@@ -270,6 +280,15 @@ layout: null
             <span><a href="https://github.com/vinhnx/vinhnx.github.io">Source</a>. Layout inspired by <a href="https://jeffdean.info/">Jeff Dean</a>.</span>
         </footer>
     </main>
+
+    <dialog class="gallery" id="gallery">
+        <form class="gallery-bar" method="dialog">
+            <a id="gallery-link" href="#projects">Go to project</a>
+            <button type="submit">Close</button>
+        </form>
+        <img id="gallery-image" alt="">
+    </dialog>
+    <script src="/assets/gallery.js"></script>
 </body>
 
 </html>

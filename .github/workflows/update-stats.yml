@@ -1,0 +1,40 @@
+name: Update stats
+
+on:
+    schedule:
+        # 03:17 UTC on the first of each month
+        - cron: "17 3 1 * *"
+    workflow_dispatch:
+
+permissions:
+    contents: write
+    pages: write
+
+concurrency:
+    group: update-stats
+
+jobs:
+    update:
+        runs-on: ubuntu-latest
+        timeout-minutes: 10
+        env:
+            GITHUB_TOKEN: ${{ github.token }}
+            GH_TOKEN: ${{ github.token }}
+        steps:
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+            - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+            - name: Fetch stats
+              run: uv run --script scripts/update_stats.py
+            - name: Commit and rebuild the site
+              run: |
+                  git add _data/stats.json
+                  if git diff --cached --quiet; then
+                      echo "Stats unchanged"
+                      exit 0
+                  fi
+                  git config user.name "github-actions[bot]"
+                  git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                  git commit -m "Update monthly stats"
+                  git push
+                  # Pushes made with GITHUB_TOKEN do not start a Pages build.
+                  gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
