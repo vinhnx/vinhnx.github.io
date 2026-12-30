@@ -5,592 +5,255 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nguyễn Xuân Vĩnh — CV</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.6;
-            color: #111827;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 48px 24px;
-            background: #fff;
-            font-size: 14px;
-        }
-
-        h1 {
-            font-size: 22px;
-            font-weight: 700;
-            letter-spacing: -0.3px;
-            margin-bottom: 4px;
-            color: #000;
-        }
-
-        .subtitle {
-            font-size: 14px;
-            font-weight: 500;
-            color: #374151;
-            margin-bottom: 4px;
-        }
-
-        .tagline {
-            font-size: 13px;
-            color: #9ca3af;
-            font-style: italic;
-            margin-bottom: 14px;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 14px;
-            margin-bottom: 28px;
-            font-size: 13px;
-            flex-wrap: wrap;
-            align-items: center;
-        }
-
-        .social-links a {
-            color: #4b5563;
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-            transition: color 0.15s;
-        }
-
-        .social-links a:hover {
-            color: #000;
-        }
-
-        .social-links .sep {
-            color: #d1d5db;
-            user-select: none;
-        }
-
-        h2 {
-            font-size: 11px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.8px;
-            margin-top: 36px;
-            margin-bottom: 18px;
-            padding-bottom: 8px;
-            border-bottom: 1.5px solid #111827;
-            color: #111827;
-        }
-
-        .intro {
-            font-size: 14px;
-            color: #374151;
-            line-height: 1.75;
-        }
-
-        .intro p + p {
-            margin-top: 10px;
-        }
-
-        .position {
-            margin-bottom: 22px;
-        }
-
-        .position-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 4px;
-            gap: 16px;
-        }
-
-        .position-meta {
-            display: flex;
-            align-items: baseline;
-            gap: 6px;
-            flex-wrap: wrap;
-        }
-
-        .position-title {
-            font-weight: 600;
-            font-size: 14px;
-            color: #111827;
-        }
-
-        .position-title a {
-            color: #111827;
-            text-decoration: none;
-        }
-
-        .position-title a:hover {
-            text-decoration: underline;
-        }
-
-        .company {
-            color: #6b7280;
-            font-size: 13px;
-        }
-
-        .date {
-            color: #9ca3af;
-            font-size: 12px;
-            white-space: nowrap;
-            flex-shrink: 0;
-        }
-
-        .description {
-            color: #4b5563;
-            font-size: 13.5px;
-            margin-top: 3px;
-            line-height: 1.65;
-        }
-
-        ul {
-            margin: 8px 0 0 0;
-            padding-left: 18px;
-        }
-
-        li {
-            font-size: 13.5px;
-            color: #4b5563;
-            margin-bottom: 3px;
-            line-height: 1.6;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: 160px 1fr;
-            gap: 10px 16px;
-            font-size: 13.5px;
-        }
-
-        .skill-category {
-            font-weight: 600;
-            color: #374151;
-        }
-
-        .skill-items {
-            color: #4b5563;
-        }
-
-        a {
-            color: #1d4ed8;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        .award {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            margin-bottom: 12px;
-            gap: 16px;
-        }
-
-        .award-title {
-            color: #374151;
-            font-size: 13.5px;
-            font-weight: 500;
-        }
-
-        .award-org {
-            color: #9ca3af;
-            font-size: 12.5px;
-            margin-top: 1px;
-        }
-
-        .writing-item {
-            margin-bottom: 10px;
-            font-size: 13.5px;
-            line-height: 1.55;
-        }
-
-        .writing-item a {
-            color: #111827;
-            font-weight: 500;
-        }
-
-        .writing-item a:hover {
-            color: #1d4ed8;
-            text-decoration: underline;
-        }
-
-        .writing-venue {
-            color: #9ca3af;
-            font-size: 12.5px;
-            margin-top: 1px;
-        }
-
-        .elsewhere {
-            margin-top: 36px;
-            padding-top: 18px;
-            border-top: 1px solid #e5e7eb;
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-            font-size: 12.5px;
-        }
-
-        .elsewhere a {
-            color: #6b7280;
-            text-decoration: none;
-        }
-
-        .elsewhere a:hover {
-            color: #111827;
-        }
-
-        .elsewhere .sep {
-            color: #d1d5db;
-        }
-
-        @media print {
-            body {
-                padding: 24px;
-                font-size: 13px;
-            }
-
-            h2 {
-                page-break-after: avoid;
-            }
-
-            .position {
-                page-break-inside: avoid;
-            }
-
-            a {
-                color: #111827;
-            }
-
-            .elsewhere {
-                display: none;
-            }
-        }
-
-        @media (max-width: 600px) {
-            body {
-                padding: 28px 16px;
-            }
-
-            .position-header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 2px;
-            }
-
-            .skills-grid {
-                grid-template-columns: 1fr;
-                gap: 4px 0;
-            }
-
-            .skill-category {
-                margin-top: 10px;
-            }
-        }
-    </style>
+    <meta name="description" content="CV of Nguyễn Xuân Vĩnh, Senior Software Engineer working on AI agents and native applications.">
+    <link rel="canonical" href="https://vinhnx.github.io/cv.html">
+    <link rel="alternate" type="text/markdown" href="https://vinhnx.github.io/cv.html.md">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="/assets/site.css">
 </head>
 
 <body>
-    <h1>Nguyễn Xuân Vĩnh</h1>
-    <div class="subtitle">Senior Software Engineer · AI Agents & Native Applications</div>
-    <div class="tagline">"Learning by doing."</div>
+    <main class="page-wrap">
+        <header class="cv-header">
+            <h1 class="hero-name">Nguyễn Xuân Vĩnh</h1>
+            <p class="cv-subtitle">Senior Software Engineer · AI Agents &amp; Native Applications</p>
+            <nav class="hero-links" aria-label="Profile links">
+                <a href="https://vinhnx.github.io/">vinhnx.github.io</a>
+                <span class="sep" aria-hidden="true">/</span>
+                <a href="https://github.com/vinhnx">github.com/vinhnx</a>
+                <span class="sep" aria-hidden="true">/</span>
+                <a href="https://www.linkedin.com/in/vinhnx">linkedin.com/in/vinhnx</a>
+                <span class="sep" aria-hidden="true">/</span>
+                <a href="https://x.com/vinhnx">x.com/vinhnx</a>
+            </nav>
+        </header>
 
-    <div class="social-links">
-        <a href="https://vinhnx.github.io" target="_blank">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <line x1="2" y1="12" x2="22" y2="12"></line>
-                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-            </svg>
-            vinhnx.github.io
-        </a>
-        <span class="sep">·</span>
-        <a href="https://github.com/vinhnx" target="_blank">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-            </svg>
-            github.com/vinhnx
-        </a>
-        <span class="sep">·</span>
-        <a href="https://www.linkedin.com/in/vinhnx" target="_blank">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-            </svg>
-            linkedin.com/in/vinhnx
-        </a>
-        <span class="sep">·</span>
-        <a href="https://x.com/vinhnx" target="_blank">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.745l7.73-8.835L1.254 2.25H8.08l4.259 5.629L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-            </svg>
-            x.com/vinhnx
-        </a>
-        <span class="sep">·</span>
-        <a href="https://chatgpt.com/u/vinhnx" target="_blank">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/>
-            </svg>
-            chatgpt.com/u/vinhnx
-        </a>
-    </div>
+        <section class="section">
+            <p class="section-intro">Software engineer with 12+ years of experience building native applications and shipping production software. Creator and maintainer of VT Code, an open-source agent harness written in Rust with a native macOS app and terminal interface.</p>
+            <p class="section-intro">Currently focused on agent engineering, runtime architecture, developer tools, and human-agent interaction. Open-source contributor to OpenAI Codex.</p>
+        </section>
 
-    <div class="intro">
-        <p>Software engineer with 12+ years of experience building native applications and shipping production software.</p>
-        <p>Creator and maintainer of VT Code, an open-source agent harness written in Rust with a native macOS app and terminal interface.</p>
-        <p>Currently focused on agent engineering, runtime architecture, developer tools, and human-agent interaction. Open-source contributor to OpenAI Codex and Qwen Code.</p>
-    </div>
-
-    <h2>Featured</h2>
-
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title"><a href="https://vinhnx.github.io/VTCode/">VT Code</a></span>
+        <section class="section">
+            <h2 class="section-heading">Experience</h2>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title">Senior iOS Engineer <span class="company">· Chợ Tốt</span></h3>
+                    <span class="date">May 2022 – Present</span>
+                </div>
+                <p>Leading AI-driven mobile development for Vietnam's largest re-commerce platform.</p>
+                <ul>
+                    <li>Architected "Quét Là Bán" / AI Rapid Listing (Đăng nhanh bằng AI), a multimodal feature combining real-time camera processing and on-device ML, serving millions of users</li>
+                    <li>Integrated TensorFlow Lite for object detection and dynamic questionnaire generation</li>
+                    <li>Built a real-time video pipeline that cut listing creation time by 70%</li>
+                </ul>
             </div>
-            <span class="date">2025 – Present</span>
-        </div>
-        <div class="description">Open-source agent harness in Rust (27-crate workspace), with a shared runtime powering a native macOS app and terminal interface. (<a href="https://github.com/vinhnx/VTCode">GitHub</a> · <a href="https://vinhnx.github.io/VTCode/">Website</a> · <a href="https://vtcode.vinhnx.chatgpt.site/">ChatGPT Site</a>)</div>
-        <ul>
-            <li>Full agent stack: agent loop, tool execution, sandboxing and permission policies, session persistence, headless execution</li>
-            <li>916 GitHub stars · 101 forks · MIT licensed</li>
-        </ul>
-    </div>
-
-    <h2>Experience</h2>
-
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title">Senior iOS Engineer</span>
-                <span class="company">· Chợ Tốt</span>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title">Mobile Engineer <span class="company">· VinHMS (Vingroup)</span></h3>
+                    <span class="date">Sep 2019 – May 2022</span>
+                </div>
+                <ul>
+                    <li>Built MyVinpearl, serving 1M+ resort guests</li>
+                    <li>Developed the CiTravel booking platform and CiOwner management system</li>
+                </ul>
             </div>
-            <span class="date">May 2022 – Present</span>
-        </div>
-        <div class="description">
-            Leading AI-driven mobile development for Vietnam's largest re-commerce platform.
-        </div>
-        <ul>
-            <li>Architected "Quét Là Bán" / AI Rapid Listing (Đăng nhanh bằng AI) — a multimodal feature
-                combining real-time camera processing and on-device ML, serving millions of users</li>
-            <li>Integrated TensorFlow Lite for object detection and dynamic questionnaire generation</li>
-            <li>Built a real-time video pipeline that cut listing creation time by 70%</li>
-        </ul>
-    </div>
-
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title">Mobile Engineer</span>
-                <span class="company">· VinHMS (Vingroup)</span>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title">iOS Developer <span class="company">· 2359 Media</span></h3>
+                    <span class="date">Feb 2014 – Sep 2019</span>
+                </div>
+                <ul>
+                    <li>Singtel TV GO: streaming app for the 2018 FIFA World Cup (Singapore)</li>
+                    <li>NewsLoop: curated news reader</li>
+                    <li>Visit Singapore: official AR travel guide for the Singapore Tourism Board</li>
+                </ul>
             </div>
-            <span class="date">Sep 2019 – May 2022</span>
-        </div>
-        <ul>
-            <li>Built MyVinpearl, serving 1M+ resort guests</li>
-            <li>Developed the CiTravel booking platform and CiOwner management system</li>
-        </ul>
-    </div>
+        </section>
 
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title">iOS Developer</span>
-                <span class="company">· 2359 Media</span>
+        <section class="section">
+            <h2 class="section-heading">Projects</h2>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title"><a href="https://vinhnx.github.io/VTCode/">VT Code</a></h3>
+                    <span class="date">2025 – Present</span>
+                </div>
+                <p>Open-source agent harness in Rust (28-crate workspace), with a shared runtime powering a native macOS app and terminal interface. (<a href="https://github.com/vinhnx/VTCode">GitHub</a> / <a href="https://vtcode.vinhnx.chatgpt.site/">ChatGPT site</a>)</p>
+                <ul>
+                    <li>Full agent stack: agent loop, tool execution, sandboxing and permission policies, session persistence, headless execution, evals</li>
+                    <li>939 GitHub stars, 109 forks, 32 contributors. MIT OR Apache-2.0</li>
+                </ul>
             </div>
-            <span class="date">Feb 2014 – Sep 2019</span>
-        </div>
-        <ul>
-            <li>Singtel TV GO — streaming app for the 2018 FIFA World Cup (Singapore)</li>
-            <li>NewsLoop — curated news reader</li>
-            <li>Visit Singapore — official AR travel guide for the Singapore Tourism Board</li>
-        </ul>
-    </div>
-
-    <h2>Projects</h2>
-
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title"><a href="https://vinhnx.github.io/VTCode/">VT Code</a></span>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title"><a href="https://github.com/vinhnx/Clendar">Clendar</a></h3>
+                    <span class="date">2020 – Present</span>
+                </div>
+                <p>Minimal SwiftUI calendar, featured by Apple. 749 GitHub stars.</p>
             </div>
-            <span class="date">2025 – Present</span>
-        </div>
-        <div class="description">Open-source agent harness in Rust (27-crate workspace) — shared runtime powering a native macOS app and terminal interface. 916 stars · 101 forks. (<a href="https://github.com/vinhnx/VTCode">GitHub</a> · <a href="https://vtcode.vinhnx.chatgpt.site/">ChatGPT Site</a>)</div>
-    </div>
-
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title"><a href="https://github.com/vinhnx/vtchat">VT Chat</a></span>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title"><a href="https://github.com/vinhnx/vtchat">VT Chat</a></h3>
+                    <span class="date">2024 – 2026</span>
+                </div>
+                <p>Privacy-first AI chat app with RAG. Archived.</p>
             </div>
-            <span class="date">2024 – Present</span>
-        </div>
-        <div class="description">Privacy-first AI chat app with RAG.</div>
-    </div>
-
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title"><a href="https://github.com/vinhnx/VT.ai">VT.ai</a></span>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title"><a href="https://github.com/vinhnx/VT.ai">VT.ai</a></h3>
+                    <span class="date">2024 – 2026</span>
+                </div>
+                <p>Multimodal AI chat with dynamic conversation routing. Archived.</p>
             </div>
-            <span class="date">2024 – Present</span>
-        </div>
-        <div class="description">Multimodal AI chat with dynamic conversation routing.</div>
-    </div>
+        </section>
 
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title"><a href="https://github.com/vinhnx/Clendar">Clendar</a></span>
+        <section class="section" id="libraries">
+            <h2 class="section-heading">Libraries &amp; Tools</h2>
+            <ul class="misc-list">
+                <li>
+                    <div class="misc-label"><a href="https://github.com/vinhnx/tui-shimmer">tui-shimmer</a></div>
+                    <div class="misc-content">Unicode-aware shimmer text effect for Ratatui terminal interfaces. 78,000+ downloads on <a href="https://crates.io/crates/tui-shimmer">crates.io</a>.</div>
+                </li>
+                <li>
+                    <div class="misc-label"><a href="https://github.com/vinhnx/codemods">Codemods</a></div>
+                    <div class="misc-content">Automated Rust migrations for axum, clap, hyper, rand, tree-sitter, and Ratatui, published on the Codemod registry.</div>
+                </li>
+                <li>
+                    <div class="misc-label"><a href="https://github.com/vinhnx/vtcode-plugins">vtcode-plugins</a></div>
+                    <div class="misc-content">General-purpose agent skills extracted from VT Code, packaged as a portable Agent Plugins plugin.</div>
+                </li>
+                <li>
+                    <div class="misc-label"><a href="https://github.com/vinhnx/Shift">Shift</a></div>
+                    <div class="misc-content">Lightweight async/await wrapper for Apple's EventKit, used in Clendar.</div>
+                </li>
+                <li>
+                    <div class="misc-label"><a href="https://github.com/vinhnx/perg">perg</a></div>
+                    <div class="misc-content">Small grep-like command-line search tool written in Rust.</div>
+                </li>
+                <li>
+                    <div class="misc-label">Other apps</div>
+                    <div class="misc-content"><a href="https://vinhnx.github.io/writedown-site/">WriteDown</a>, a Markdown editor with cloud sync, and <a href="https://vinhnx.github.io/humid-site/">Humid</a>, a voice-first weather app built on Combine.</div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section" id="open-source">
+            <h2 class="section-heading">Open Source Contributions</h2>
+            <ul class="misc-list">
+                <li>
+                    <div class="misc-label">OpenAI Codex</div>
+                    <div class="misc-content">Improved usage URLs in the status card (<a href="https://github.com/openai/codex/pull/6111">#6111</a>) and fixed the advanced guide (<a href="https://github.com/openai/codex/pull/5649">#5649</a>).</div>
+                </li>
+                <li>
+                    <div class="misc-label">GPUI Kit</div>
+                    <div class="misc-content">Fixed wrapping of long questionnaire summaries in the component stories (<a href="https://github.com/longbridge/gpui-kit/pull/3776">#3776</a>).</div>
+                </li>
+                <li>
+                    <div class="misc-label">Open Responses</div>
+                    <div class="misc-content">Added the initial API specification as <code>llms.txt</code> (<a href="https://github.com/openresponses/openresponses/pull/37">#37</a>).</div>
+                </li>
+                <li>
+                    <div class="misc-label">Agent ecosystem</div>
+                    <div class="misc-content">Added VT Code to the <a href="https://github.com/huggingface/huggingface.js/pull/2274">Hugging Face agent harness registry</a>, the <a href="https://github.com/agentclientprotocol/registry/pull/215">Agent Client Protocol registry</a>, and the <a href="https://github.com/modelcontextprotocol/modelcontextprotocol/pull/1690">Model Context Protocol client docs</a>.</div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section" id="writing">
+            <h2 class="section-heading">Writing &amp; Media</h2>
+            <ul class="dated-list">
+                <li>
+                    <span class="dated-label">Sep 2026</span>
+                    <span><a href="https://huggingface.co/blog/vinhnx90/building-vtcode-a-year-in">Building VT Code, a year in</a>, Hugging Face Blog (<a href="https://www.youtube.com/watch?v=PvL_kPjgU6o">video</a> / <a href="https://www.youtube.com/watch?v=XLoswcd5rH0">podcast</a>)</span>
+                </li>
+                <li>
+                    <span class="dated-label">Dec 2025</span>
+                    <span><a href="https://huggingface.co/blog/vinhnx90/vt-code">Lessons from Building VT Code: An Open-Source CLI AI Coding Agent</a>, Hugging Face Blog</span>
+                </li>
+                <li>
+                    <span class="dated-label">Jul 2025</span>
+                    <span><a href="https://blog.chotot.com/rapid-listing-building-multi-modal-ai-application/">Rapid Listing: Building a Multimodal AI Application for iOS</a>, Chợ Tốt Engineering Blog</span>
+                </li>
+                <li>
+                    <span class="dated-label">Oct 2021</span>
+                    <span><a href="https://speakerdeck.com/vinhnx/intro-to-swiftui">Intro to SwiftUI</a>, slides on Speaker Deck</span>
+                </li>
+                <li>
+                    <span class="dated-label">Ongoing</span>
+                    <span><a href="https://github.com/vinhnx/notes">Today I Learned</a>, a running journal on programming and everything else</span>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2 class="section-heading">Skills</h2>
+            <ul class="misc-list">
+                <li>
+                    <div class="misc-label">Languages</div>
+                    <div class="misc-content">Rust, Swift, Objective-C, Python, JavaScript, TypeScript, Ruby</div>
+                </li>
+                <li>
+                    <div class="misc-label">Agent engineering</div>
+                    <div class="misc-content">Agent runtime design, tool execution, sandboxing and permission policies, session persistence, headless execution, evaluations, MCP/ACP integration, plugin systems</div>
+                </li>
+                <li>
+                    <div class="misc-label">AI / ML</div>
+                    <div class="misc-content">LLMs, multimodal processing, on-device ML, NLP, RAG, agentic workflows</div>
+                </li>
+                <li>
+                    <div class="misc-label">Native</div>
+                    <div class="misc-content">UIKit, SwiftUI, Combine, Core Data, AVFoundation, Core ML, TensorFlow Lite, macOS app development</div>
+                </li>
+                <li>
+                    <div class="misc-label">Architecture</div>
+                    <div class="misc-content">Clean Architecture, MVVM, Protocol-Oriented Programming, local-first design</div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2 class="section-heading">Education</h2>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title">B.Eng., Information Technology <span class="company">· Tay Do University</span></h3>
+                    <span class="date">2008 – 2012</span>
+                </div>
             </div>
-            <span class="date">2020 – Present</span>
-        </div>
-        <div class="description">Minimal SwiftUI calendar — featured by Apple.</div>
-    </div>
+        </section>
 
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title"><a href="http://vinhnx.github.io/writedown-site/">WriteDown</a></span>
+        <section class="section">
+            <h2 class="section-heading">Certifications</h2>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title">5-Day Gen AI Intensive <span class="company">· Kaggle &amp; Google</span></h3>
+                    <span class="date">2025</span>
+                </div>
             </div>
-        </div>
-        <div class="description">Markdown editor with cloud sync.</div>
-    </div>
-
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title"><a href="http://vinhnx.github.io/humid-site/">Humid</a></span>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title">AI Agents Fundamentals <span class="company">· Hugging Face</span></h3>
+                    <span class="date">2025</span>
+                </div>
             </div>
-        </div>
-        <div class="description">Voice-first weather app built on Combine.</div>
-    </div>
-
-    <h2>Open Source Contributions</h2>
-
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title">
-                    <a href="https://github.com/openai/codex/commits?author=vinhnx">OpenAI Codex Contributor</a>
-                </span>
+            <div class="position">
+                <div class="position-header">
+                    <h3 class="position-title">The Reasoning Course: Building AI Models That Reason <span class="company">· Hugging Face</span></h3>
+                    <span class="date">2025</span>
+                </div>
             </div>
-        </div>
-        <div class="description">Contributed to OpenAI's open-source Codex CLI (merged commits).</div>
-    </div>
+        </section>
 
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title">
-                    <a href="https://github.com/QwenLM/qwen-code/pull/933">Alibaba's QwenCode Contributor</a>
-                </span>
-            </div>
-        </div>
-        <div class="description">Contributed to Alibaba's Qwen Code CLI (merged PR).</div>
-    </div>
-
-    <h2>Writing</h2>
-
-    <div class="writing-item">
-        <a href="https://huggingface.co/blog/vinhnx90/building-vtcode-a-year-in" target="_blank">
-            Building VT Code, a year in
-        </a>
-        <div class="writing-venue">HuggingFace Blog</div>
-    </div>
-
-    <div class="writing-item">
-        <a href="https://huggingface.co/blog/vinhnx90/vt-code" target="_blank">
-            Lessons from Building VT Code: An Open-Source CLI AI Coding Agent
-        </a>
-        <div class="writing-venue">HuggingFace Blog</div>
-    </div>
-
-    <div class="writing-item">
-        <a href="https://blog.chotot.com/rapid-listing-building-multi-modal-ai-application/" target="_blank">
-            Rapid Listing — Building a Multimodal AI Application for iOS
-        </a>
-        <div class="writing-venue">Chợ Tốt Engineering Blog</div>
-    </div>
-
-    <h2>Skills</h2>
-
-    <div class="skills-grid">
-        <div class="skill-category">Languages</div>
-        <div class="skill-items">Rust, Swift, Objective-C, Python, JavaScript, TypeScript, Ruby</div>
-
-        <div class="skill-category">Agent engineering</div>
-        <div class="skill-items">Agent runtime design, tool execution, sandboxing and permission policies, session persistence, headless execution, evaluations, MCP/ACP integration, plugin systems</div>
-
-        <div class="skill-category">AI / ML</div>
-        <div class="skill-items">LLMs, multimodal processing, on-device ML, NLP, RAG, agentic workflows</div>
-
-        <div class="skill-category">Native</div>
-        <div class="skill-items">UIKit, SwiftUI, Combine, Core Data, AVFoundation, Core ML, TensorFlow Lite, macOS app development</div>
-
-        <div class="skill-category">Architecture</div>
-        <div class="skill-items">Clean Architecture, MVVM, Protocol-Oriented Programming, local-first design</div>
-    </div>
-
-    <h2>Education</h2>
-
-    <div class="position">
-        <div class="position-header">
-            <div class="position-meta">
-                <span class="position-title">B.Eng., Information Technology</span>
-                <span class="company">· Tay Do University</span>
-            </div>
-            <span class="date">2008 – 2012</span>
-        </div>
-    </div>
-
-    <h2>Certifications</h2>
-
-    <div class="award">
-        <div>
-            <div class="award-title">5-Day Gen AI Intensive</div>
-            <div class="award-org">Kaggle &amp; Google</div>
-        </div>
-        <span class="date">2025</span>
-    </div>
-
-    <div class="award">
-        <div>
-            <div class="award-title">AI Agents Fundamentals</div>
-            <div class="award-org">Hugging Face</div>
-        </div>
-        <span class="date">2025</span>
-    </div>
-
-    <div class="award">
-        <div>
-            <div class="award-title">The Reasoning Course — Building AI Models That Reason</div>
-            <div class="award-org">Hugging Face</div>
-        </div>
-        <span class="date">2025</span>
-    </div>
-
-    <div class="elsewhere">
-        <a href="https://github.com/vinhnx" target="_blank">GitHub</a>
-        <span class="sep">·</span>
-        <a href="https://huggingface.co/vinhnx90" target="_blank">HuggingFace</a>
-        <span class="sep">·</span>
-        <a href="https://www.linkedin.com/in/vinhnx" target="_blank">LinkedIn</a>
-        <span class="sep">·</span>
-        <a href="https://stackoverflow.com/users/1477298/vinh-nguyen" target="_blank">Stack Overflow</a>
-        <span class="sep">·</span>
-        <a href="https://twitter.com/vinhnx" target="_blank">Twitter</a>
-        <span class="sep">·</span>
-        <a href="https://news.ycombinator.com/user?id=vinhnx" target="_blank">Hacker News</a>
-        <span class="sep">·</span>
-        <a href="https://chatgpt.com/u/vinhnx" target="_blank">ChatGPT</a>
-    </div>
-
+        <footer class="footer">
+            <span>
+                <a href="https://www.youtube.com/@vinhnx90">YouTube</a> /
+                <a href="https://stackoverflow.com/users/1477298/vinh-nguyen">Stack Overflow</a> /
+                <a href="https://news.ycombinator.com/user?id=vinhnx">Hacker News</a> /
+                <a href="https://chatgpt.com/u/vinhnx">ChatGPT</a>
+            </span>
+            <span><a href="https://github.com/vinhnx/vinhnx.github.io">Source</a>. Layout inspired by <a href="https://jeffdean.info/">Jeff Dean</a>.</span>
+        </footer>
+    </main>
 </body>
+
 </html>

@@ -14,15 +14,15 @@ Software engineer with 12+ years of experience building native applications and 
 
 Creator and maintainer of VT Code, an open-source agent harness written in Rust with a native macOS app and terminal interface.
 
-Currently focused on agent engineering, runtime architecture, developer tools, and human-agent interaction. Open-source contributor to OpenAI Codex and Qwen Code.
+Currently focused on agent engineering, runtime architecture, developer tools, and human-agent interaction. Open-source contributor to OpenAI Codex.
 
 ---
 
 ## Featured
 
-**[VT Code](https://vinhnx.github.io/VTCode/)** — Open-source agent harness in Rust (27-crate workspace), with a shared runtime powering a native macOS app and terminal interface. Full agent stack: agent loop, tool execution, sandboxing and permission policies, session persistence, and headless execution.
+**[VT Code](https://vinhnx.github.io/VTCode/)** — Open-source agent harness in Rust (28-crate workspace), with a shared runtime powering a native macOS app and terminal interface. Full agent stack: agent loop, tool execution, sandboxing and permission policies, session persistence, and headless execution.
 
-916 GitHub stars · 101 forks
+939 GitHub stars · 109 forks
 
 [GitHub](https://github.com/vinhnx/VTCode) · [Website](https://vinhnx.github.io/VTCode/) · [ChatGPT Site](https://vtcode.vinhnx.chatgpt.site/)
 
@@ -52,16 +52,28 @@ Leading AI-driven mobile development for Vietnam's largest re-commerce platform.
 ## Projects
 
 **Personal**
-- **[VT Code](https://vinhnx.github.io/VTCode/)** — Open-source agent harness in Rust (27-crate workspace) — shared runtime powering a native macOS app and terminal interface. 916 stars · 101 forks. ([GitHub](https://github.com/vinhnx/VTCode) · [ChatGPT Site](https://vtcode.vinhnx.chatgpt.site/))
-- **[VT Chat](https://github.com/vinhnx/vtchat)** — Privacy-first AI chat app with RAG
-- **[VT.ai](https://github.com/vinhnx/VT.ai)** — Multimodal AI chat with dynamic conversation routing
-- **[Clendar](https://github.com/vinhnx/Clendar)** — Minimal SwiftUI calendar, featured by Apple
+- **[VT Code](https://vinhnx.github.io/VTCode/)** — Open-source agent harness in Rust (28-crate workspace) — shared runtime powering a native macOS app and terminal interface. 939 stars · 109 forks. ([GitHub](https://github.com/vinhnx/VTCode) · [ChatGPT Site](https://vtcode.vinhnx.chatgpt.site/))
+- **[VT Chat](https://github.com/vinhnx/vtchat)** — Privacy-first AI chat app with RAG (2024 – 2026, archived)
+- **[VT.ai](https://github.com/vinhnx/VT.ai)** — Multimodal AI chat with dynamic conversation routing (2024 – 2026, archived)
+- **[Clendar](https://github.com/vinhnx/Clendar)** — Minimal SwiftUI calendar, featured by Apple. 749 stars
 - **[WriteDown](http://vinhnx.github.io/writedown-site/)** — Markdown editor with cloud sync
 - **[Humid](http://vinhnx.github.io/humid-site/)** — Voice-first weather app built on Combine
 
-**Open Source**
-- **[OpenAI Codex](https://github.com/openai/codex/commits?author=vinhnx)** — Contributor to OpenAI's Codex CLI (merged commits)
-- **[QwenCode](https://github.com/QwenLM/qwen-code/pull/933)** — Contributor to Alibaba's Qwen Code CLI (merged PR)
+**Libraries & Tools**
+
+- [tui-shimmer](https://github.com/vinhnx/tui-shimmer): Unicode-aware shimmer text effect for Ratatui terminal interfaces, 78,000+ crates.io downloads
+- [Codemods](https://github.com/vinhnx/codemods): automated Rust migrations for axum, clap, hyper, rand, tree-sitter, and Ratatui
+- [vtcode-plugins](https://github.com/vinhnx/vtcode-plugins): general-purpose agent skills extracted from VT Code, packaged as a portable plugin
+- [Shift](https://github.com/vinhnx/Shift): lightweight async/await wrapper for Apple's EventKit
+- [perg](https://github.com/vinhnx/perg): small grep-like command-line search tool written in Rust
+- [Ciapre](https://github.com/vinhnx/Ciapre): dark color scheme for Xcode, Sublime Text, iTerm2, and Helix
+
+**Open Source Contributions**
+
+- **OpenAI Codex**: improved usage URLs in the status card ([#6111](https://github.com/openai/codex/pull/6111)) and fixed the advanced guide ([#5649](https://github.com/openai/codex/pull/5649))
+- **GPUI Kit**: fixed wrapping of long questionnaire summaries in the component stories ([#3776](https://github.com/longbridge/gpui-kit/pull/3776))
+- **Open Responses**: added the initial API specification as `llms.txt` ([#37](https://github.com/openresponses/openresponses/pull/37))
+- **Agent ecosystem**: added VT Code to the [Hugging Face agent harness registry](https://github.com/huggingface/huggingface.js/pull/2274), the [Agent Client Protocol registry](https://github.com/agentclientprotocol/registry/pull/215), and the [Model Context Protocol client docs](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/1690)
 
 ---
 

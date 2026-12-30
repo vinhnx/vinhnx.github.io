@@ -1,0 +1,377 @@
+:root {
+    --bg: #ffffff;
+    --text: #1f2328;
+    --heading: #111111;
+    --muted: #57606a;
+    --border: #e6e8ec;
+    --separator: #b0b7c0;
+    --link: #1769c2;
+    --link-hover: #b45309;
+    --award: #b91c1c;
+    --chip-bg: #f6f8fa;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14.5px;
+    line-height: 1.58;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+a:hover, a:focus-visible {
+    color: var(--link-hover);
+    text-decoration: underline;
+}
+
+.page-wrap {
+    width: 100%;
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 28px 20px 56px;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 12px 4px 20px;
+}
+
+.hero-bio {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.hero-name {
+    margin: 0 0 14px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+    color: var(--heading);
+}
+
+.hero-bio p {
+    margin: 0 0 12px;
+}
+
+.hero-photo {
+    flex: 0 0 215px;
+    width: 215px;
+    height: 215px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    object-fit: cover;
+}
+
+.hero-links {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 8px;
+    font-size: 14px;
+}
+
+.sep {
+    color: var(--separator);
+    user-select: none;
+}
+
+/* Sections */
+.section {
+    margin-top: 32px;
+}
+
+.section-heading {
+    margin: 0 0 10px;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    color: var(--heading);
+}
+
+.section-intro {
+    margin: 0 0 12px;
+}
+
+.stat-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    padding: 9px 14px;
+    margin: 12px 0 14px;
+    background: var(--chip-bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.stat-strip strong {
+    color: var(--text);
+}
+
+.feature-shot {
+    display: block;
+    margin: 14px 0 10px;
+}
+
+.feature-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #d4d8de;
+    border-radius: 8px;
+}
+
+/* Project rows: thumbnail and details */
+.work-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 14px 0;
+}
+
+.work-thumb {
+    flex: 0 0 176px;
+    width: 176px;
+    height: 118px;
+    border: 1px solid #d4d8de;
+    border-radius: 2px;
+    object-fit: cover;
+}
+
+.work-body {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.work-title {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.work-meta {
+    margin-top: 3px;
+    font-size: 13.5px;
+    color: var(--muted);
+}
+
+.work-award {
+    color: var(--award);
+    font-weight: 600;
+}
+
+.work-links {
+    margin-top: 4px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 13px;
+}
+
+.work-summary {
+    margin: 7px 0 0;
+    font-size: 13.8px;
+    line-height: 1.54;
+}
+
+/* Label and content lists */
+.misc-list, .dated-list {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.misc-list > li, .dated-list > li {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    font-size: 14px;
+}
+
+.misc-label {
+    flex: 0 0 150px;
+    font-weight: 700;
+    font-size: 13.5px;
+}
+
+.dated-label {
+    flex: 0 0 92px;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.misc-content {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.footer {
+    margin-top: 44px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--muted);
+}
+
+/* CV */
+.cv-header {
+    text-align: center;
+}
+
+.cv-subtitle {
+    margin: 0 0 4px;
+    color: var(--muted);
+}
+
+.position {
+    margin-bottom: 18px;
+}
+
+.position-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+}
+
+.position-title {
+    margin: 0;
+    font-size: 14.5px;
+    font-weight: 700;
+}
+
+.position-title .company {
+    font-weight: 400;
+    color: var(--muted);
+}
+
+.date {
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.position p {
+    margin: 3px 0 0;
+}
+
+.position ul {
+    margin: 6px 0 0;
+    padding-left: 18px;
+}
+
+.position li {
+    margin-bottom: 3px;
+}
+
+@media (max-width: 680px) {
+    .hero {
+        flex-direction: column-reverse;
+        gap: 18px;
+        padding-top: 4px;
+    }
+
+    .hero-photo {
+        flex-basis: auto;
+        width: 168px;
+        height: 168px;
+    }
+
+    .work-row {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .work-thumb {
+        flex-basis: auto;
+        width: 240px;
+        height: 161px;
+    }
+
+    .misc-list > li, .dated-list > li, .position-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px;
+    }
+
+    .misc-label, .dated-label {
+        flex-basis: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    a {
+        transition: none;
+    }
+}
+
+@media print {
+    body {
+        font-size: 12px;
+    }
+
+    .page-wrap {
+        max-width: none;
+        padding: 0;
+    }
+
+    .section {
+        margin-top: 18px;
+    }
+
+    .section-heading {
+        font-size: 17px;
+        break-after: avoid;
+    }
+
+    .position, .misc-list > li {
+        break-inside: avoid;
+    }
+
+    a {
+        color: var(--text);
+    }
+
+    .footer {
+        display: none;
+    }
+}
