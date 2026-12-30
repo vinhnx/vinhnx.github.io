@@ -14,33 +14,35 @@ layout: null
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
-    <link rel="stylesheet" href="/assets/site.css">
+    <link rel="stylesheet" href="/assets/site.css?v={{ site.time | date: '%s' }}">
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
-    <script src="/assets/theme.js"></script>
+    <meta name="theme-color" content="#1f2433" media="(prefers-color-scheme: dark)">
+    <script src="/assets/theme.js?v={{ site.time | date: '%s' }}"></script>
 </head>
 
 <body>
     <a class="skip-link" href="#content">Skip to content</a>
     <main class="page-wrap" id="content">
-        <div class="theme-control" hidden>
-            <label for="theme-select">Theme</label>
-            <select id="theme-select">
-                <option value="system">System</option>
-                <option value="light">Light</option>
-                <option value="dark">Dark</option>
-            </select>
+        <div class="topbar">
+            <nav aria-label="Site">
+                <a href="/">Home</a>
+                <a href="/cv.html" aria-current="page">CV</a>
+            </nav>
+            <div class="theme-control" hidden>
+                <label for="theme-select">Theme</label>
+                <select id="theme-select">
+                    <option value="system">System</option>
+                    <option value="light">Light</option>
+                    <option value="dark">Dark</option>
+                </select>
+            </div>
         </div>
         <header class="cv-header">
-            <h1 class="hero-name">Nguyễn Xuân Vĩnh</h1>
-            <p class="cv-subtitle">Senior Software Engineer · AI Agents &amp; Native Applications</p>
+            <h1 class="hero-name">Nguyễn Xuân Vĩnh <span>Senior Software Engineer</span></h1>
             <nav class="hero-links" aria-label="Profile links">
                 <a href="https://vinhnx.github.io/">vinhnx.github.io</a>
-                <span class="sep" aria-hidden="true">/</span>
                 <a href="https://github.com/vinhnx">github.com/vinhnx</a>
-                <span class="sep" aria-hidden="true">/</span>
                 <a href="https://www.linkedin.com/in/vinhnx">linkedin.com/in/vinhnx</a>
-                <span class="sep" aria-hidden="true">/</span>
                 <a href="https://x.com/vinhnx">x.com/vinhnx</a>
             </nav>
         </header>
@@ -261,9 +263,9 @@ layout: null
 
         <footer class="footer">
             <span>
-                <a href="https://www.youtube.com/@vinhnx90">YouTube</a> /
-                <a href="https://stackoverflow.com/users/1477298/vinh-nguyen">Stack Overflow</a> /
-                <a href="https://news.ycombinator.com/user?id=vinhnx">Hacker News</a> /
+                <a href="https://www.youtube.com/@vinhnx90">YouTube</a> &nbsp;
+                <a href="https://stackoverflow.com/users/1477298/vinh-nguyen">Stack Overflow</a> &nbsp;
+                <a href="https://news.ycombinator.com/user?id=vinhnx">Hacker News</a> &nbsp;
                 <a href="https://chatgpt.com/u/vinhnx">ChatGPT</a>
             </span>
             <span><a href="https://github.com/vinhnx/vinhnx.github.io">Source</a>. Layout inspired by <a href="https://jeffdean.info/">Jeff Dean</a>.</span>
